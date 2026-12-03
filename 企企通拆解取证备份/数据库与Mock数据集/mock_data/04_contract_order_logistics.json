@@ -1,0 +1,226 @@
+{
+  "simple_contracts": [
+    {
+      "id": "1668000000000030001",
+      "els_account": "31015758",
+      "contract_no": "CN202306050006",
+      "contract_name": "2023年度原辅料简式框架合同",
+      "contract_desc": "原辅料年度采购框架协议",
+      "contract_type": "简式合同",
+      "is_supplement": false,
+      "contract_version": 1,
+      "status": "NEW",
+      "approval_status": "未审批",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "purchase_group_code": "Z01",
+      "is_e_sign": true,
+      "sign_place": "深圳市南山区",
+      "sign_date": "2023-06-05",
+      "effective_date": "2023-06-07",
+      "expiry_date": "2023-06-30",
+      "currency": "人民币",
+      "contract_total_amount": 10000.0000,
+      "items": [
+        { "item_no": "166412131016728", "item_name": "合同明细1", "item_type": "标准", "item_version": 1, "is_void": false, "source_type": "手动创建" }
+      ]
+    },
+    {
+      "id": "1668000000000030002",
+      "els_account": "31015758",
+      "contract_no": "CN202305230028",
+      "contract_name": "合同（预付款）框架协议",
+      "contract_type": "简式合同",
+      "is_supplement": false,
+      "contract_version": 1,
+      "status": "ARCHIVED",
+      "approval_status": "同意",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "is_e_sign": false,
+      "currency": "人民币",
+      "contract_total_amount": 50000.0000,
+      "items": []
+    }
+  ],
+  "purchase_orders": [
+    {
+      "id": "1668000000000031001",
+      "els_account": "31015758",
+      "po_no": "PO202306070002",
+      "po_version": 1,
+      "po_type": "标准订单",
+      "po_date": "2023-06-07",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "order_status": "CONFIRMED",
+      "publish_status": "PUBLISHED",
+      "delivery_status": "UNDELIVERED",
+      "approval_status": "无需审批",
+      "need_approval": false,
+      "auto_send_after_approval": true,
+      "is_urgent": false,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "payment_terms": "30 DAYS AMS",
+      "payment_method": "现金",
+      "currency": "人民币",
+      "base_currency": "人民币",
+      "exchange_rate": 1.0,
+      "total_amount_gross": 17600.0000,
+      "total_amount_net": 16331.2999,
+      "buyer_owner": "chenyaping_陈雅萍",
+      "source_type": "SRM手工新建",
+      "items": [
+        {
+          "line_no": 1,
+          "line_status": "CONFIRMED",
+          "delivery_arrangement": "送货通知",
+          "progress_check_enabled": false,
+          "factory_code": "D01",
+          "storage_location": "CK_CYP",
+          "material_code": "WL0530",
+          "material_desc": "白毫银针",
+          "order_qty": 20,
+          "received_qty": 0,
+          "unit": "盒",
+          "tax_code": "J1",
+          "tax_rate": 0.13,
+          "unit_price_gross": 580.0000,
+          "line_amount_gross": 11600.0000
+        },
+        {
+          "line_no": 2,
+          "line_status": "CONFIRMED",
+          "delivery_arrangement": "订单行",
+          "progress_check_enabled": false,
+          "factory_code": "D01",
+          "storage_location": "CK_CYP",
+          "material_code": "WL20230418",
+          "material_desc": "耳机（交货计划）",
+          "order_qty": 10,
+          "received_qty": 0,
+          "unit": "副",
+          "tax_code": "J1",
+          "tax_rate": 0.13,
+          "unit_price_gross": 600.0000,
+          "line_amount_gross": 6000.0000
+        }
+      ]
+    },
+    {
+      "id": "1668000000000031002",
+      "els_account": "31015758",
+      "po_no": "PO202306070001",
+      "po_version": 1,
+      "po_type": "标准订单",
+      "po_date": "2023-06-07",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "order_status": "CONFIRMED",
+      "publish_status": "PUBLISHED",
+      "delivery_status": "PARTIAL_RECEIVED",
+      "approval_status": "无需审批",
+      "is_urgent": false,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "payment_terms": "30 DAYS AMS",
+      "payment_method": "银行",
+      "currency": "人民币",
+      "total_amount_gross": 16440.0000,
+      "total_amount_net": 14548.6726,
+      "buyer_owner": "chenyaping_陈雅萍",
+      "source_type": "SRM手工新建",
+      "items": [
+        { "line_no": 1, "line_status": "CONFIRMED", "delivery_arrangement": "交货计划", "factory_code": "D01", "storage_location": "CK_CYP", "material_code": "WL20230418", "order_qty": 10, "received_qty": 6, "unit": "副" },
+        { "line_no": 3, "line_status": "CONFIRMED", "delivery_arrangement": "交货计划", "factory_code": "D01", "storage_location": "CK_CYP", "material_code": "WL0530", "order_qty": 18, "received_qty": 10, "unit": "盒" }
+      ]
+    },
+    {
+      "id": "1668000000000031003",
+      "els_account": "31015758",
+      "po_no": "PO202306030001",
+      "po_version": 3,
+      "po_type": "标准订单",
+      "po_date": "2023-06-03",
+      "supplier_els": "31047507",
+      "supplier_name": "北京非标公司",
+      "order_status": "CHANGING",
+      "publish_status": "CHANGE_UNPUBLISHED",
+      "delivery_status": "PARTIAL_RECEIVED",
+      "approval_status": "无需审批",
+      "is_urgent": false,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "payment_terms": "30 DAYS AMS",
+      "payment_method": "银行",
+      "currency": "人民币",
+      "total_amount_gross": 6000.0000,
+      "total_amount_net": 5309.7345,
+      "buyer_owner": "lifeng_李峰",
+      "source_type": "SRM手工新建",
+      "items": [
+        { "line_no": 1, "line_status": "CONFIRMED", "delivery_arrangement": "订单行", "factory_code": "D01", "storage_location": "K01", "material_code": "FB2023", "order_qty": 60, "received_qty": 30, "unit": "套" }
+      ]
+    },
+    {
+      "id": "1668000000000031004",
+      "els_account": "31015758",
+      "po_no": "PO202305290002",
+      "po_version": 1,
+      "po_type": "标准订单",
+      "po_date": "2023-05-29",
+      "supplier_els": "31053101",
+      "supplier_name": "test-代注册供应商名称",
+      "order_status": "CONFIRMED",
+      "publish_status": "PUBLISHED",
+      "delivery_status": "FULL_RECEIVED",
+      "approval_status": "无需审批",
+      "is_urgent": false,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "payment_terms": "30%预付，余款收货时付清",
+      "payment_method": "银行",
+      "currency": "人民币",
+      "total_amount_gross": 1000.0000,
+      "total_amount_net": 884.9558,
+      "buyer_owner": "yangmanjiang_杨满江",
+      "source_type": "采购申请",
+      "items": [
+        { "line_no": 1, "line_status": "CONFIRMED", "delivery_arrangement": "订单行", "factory_code": "D02", "storage_location": "K01", "material_code": "10001", "material_desc": "test-物料描述", "order_qty": 100, "received_qty": 100, "unit": "个", "unit_price_gross": 10.0, "line_amount_gross": 1000.0 }
+      ]
+    }
+  ],
+  "delivery_plans": [
+    { "id": "1668000000000032001", "els_account": "31015758", "po_no": "PO202306070001", "po_line_no": 1, "plan_line_no": 1, "factory_code": "D01", "storage_location": "CK_CYP", "material_code": "WL20230418", "order_qty": 10, "is_closed": false, "is_frozen": false },
+    { "id": "1668000000000032002", "els_account": "31015758", "po_no": "PO202306070001", "po_line_no": 3, "plan_line_no": 4, "factory_code": "D01", "storage_location": "CK_CYP", "material_code": "WL0530", "order_qty": 18, "is_closed": false, "is_frozen": false },
+    { "id": "1668000000000032003", "els_account": "31015758", "po_no": "PO202306030001", "po_line_no": 1, "plan_line_no": 1, "factory_code": "D01", "storage_location": "K01", "material_code": "FB2023", "order_qty": 60, "is_closed": false, "is_frozen": true }
+  ],
+  "delivery_notices": [
+    { "id": "1668000000000033001", "els_account": "31015758", "notice_no": "TZ202306070001", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "buyer_short_name": "Q3演示", "status": "CONFIRMED", "publish_status": "变更已发布", "delivery_arrangement": "送货通知", "factory_code": "D01" },
+    { "id": "1668000000000033002", "els_account": "31015758", "notice_no": "TZ202304180001", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "buyer_short_name": "Q3演示", "status": "CONFIRMED", "publish_status": "已发布", "delivery_arrangement": "送货通知", "factory_code": "D01" }
+  ],
+  "delivery_notes": [
+    { "id": "1668000000000034001", "els_account": "31015758", "dn_no": "DN202306070001", "source_notice_no": "TZ202306070001", "supplier_els": "31015852", "supplier_erp_code": "20230410", "supplier_name": "福建季节留恋有限公司", "delivery_mode": "自送", "ship_date": "2023-06-07", "plan_arrival_date": null, "status": "IN_TRANSIT" },
+    { "id": "1668000000000034002", "els_account": "31015758", "dn_no": "DN202306070002", "source_notice_no": "TZ202306070001", "supplier_els": "31015852", "supplier_erp_code": "20230410", "supplier_name": "福建季节留恋有限公司", "delivery_mode": "物流", "ship_date": "2023-06-07", "plan_arrival_date": null, "status": "PARTIAL_RECEIVED" },
+    { "id": "1668000000000034003", "els_account": "31015758", "dn_no": "DN202306030001", "source_notice_no": null, "supplier_els": "31047507", "supplier_erp_code": null, "supplier_name": "北京非标公司", "delivery_mode": "自送", "ship_date": "2023-06-03", "plan_arrival_date": null, "status": "FULL_RECEIVED" }
+  ],
+  "return_orders": [
+    { "id": "1668000000000035001", "els_account": "31015758", "return_no": "TH202306050001", "supplier_els": "31015808", "supplier_name": "深圳市演示供应商", "doc_type": "正常退货", "return_mode": "自提", "status": "NEW", "can_edit": true, "can_ship_out": false },
+    { "id": "1668000000000035002", "els_account": "31015758", "return_no": "TH202304190001", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "doc_type": "正常退货", "return_mode": "自提", "status": "CONFIRMED", "can_edit": false, "can_ship_out": true }
+  ],
+  "material_vouchers": [
+    { "id": "1668000000000036001", "els_account": "31015758", "voucher_no": "VN202306070001", "voucher_line_no": 3, "related_doc_no": "DN202306070002", "related_line_no": 4, "po_no": "PO202306070001", "supplier_els": "31015852", "supplier_erp_code": "20230410", "supplier_name": "福建季节留恋有限公司", "voucher_date": "2023-06-07", "voucher_status": "NORMAL", "move_type": "收货", "sap_move_code": "101", "debit_credit_flag": "+", "qty": 10, "amount_gross": 5800.0, "can_reverse": true },
+    { "id": "1668000000000036002", "els_account": "31015758", "voucher_no": "VN202306050001", "voucher_line_no": 1, "related_doc_no": "DN202306030001", "related_line_no": 1, "po_no": "PO202306030001", "supplier_els": "31047507", "supplier_name": "北京非标公司", "voucher_date": "2023-06-05", "voucher_status": "INSPECTING", "move_type": "收货", "sap_move_code": "101", "debit_credit_flag": "+", "qty": 30, "amount_gross": 3000.0, "can_reverse": false },
+    { "id": "1668000000000036003", "els_account": "31015758", "voucher_no": "VN202305300001", "voucher_line_no": 1, "related_doc_no": null, "po_no": "PO202305290002", "supplier_els": "31053101", "supplier_name": "test-代注册供应商名称", "voucher_date": "2023-05-30", "voucher_status": "NORMAL", "move_type": "收货", "sap_move_code": "101", "debit_credit_flag": "+", "qty": 50, "amount_gross": 500.0, "reconciled_flag": true, "can_reverse": true },
+    { "id": "1668000000000036004", "els_account": "31015758", "voucher_no": "VN202305300001", "voucher_line_no": 2, "related_doc_no": null, "po_no": "PO202305290002", "supplier_els": "31053101", "supplier_name": "test-代注册供应商名称", "voucher_date": "2023-05-30", "voucher_status": "NORMAL", "move_type": "收货", "sap_move_code": "101", "debit_credit_flag": "+", "qty": 50, "amount_gross": 500.0, "reconciled_flag": true, "can_reverse": true },
+    { "id": "1668000000000036005", "els_account": "31015758", "voucher_no": "VN202306050002", "voucher_line_no": 3, "related_doc_no": null, "supplier_els": "31015808", "supplier_name": "深圳市演示供应商", "voucher_date": "2023-06-05", "voucher_status": "NORMAL", "move_type": "冲销收货", "sap_move_code": "102", "debit_credit_flag": "-", "qty": -10, "amount_gross": -1000.0, "can_reverse": false }
+  ],
+  "delivery_addresses": [
+    { "id": "1668000000000037001", "els_account": "31015758", "org_type": "工厂", "org_name": "D01_深圳企企通工厂", "receive_address": "广东省深圳市南山区高新科技园", "receive_company": "深圳企企通科技有限公司", "receiver_name": "孟令泉", "receiver_phone": "18581460001" }
+  ]
+}

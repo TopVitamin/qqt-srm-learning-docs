@@ -1,0 +1,256 @@
+{
+  "reconciliations": [
+    {
+      "id": "1668000000000040001",
+      "els_account": "31015758",
+      "reconciliation_no": "PR202305310001",
+      "creator_els": "31015758",
+      "supplier_els": "31053101",
+      "supplier_name": "test-代注册供应商名称",
+      "status": "INVOICE_CONFIRMED",
+      "publish_status": "已发布",
+      "supplier_confirm_status": "供应商已确认",
+      "invoice_confirm_status": "已确认",
+      "invoice_status": "已开票",
+      "start_date": "2023-05-29",
+      "end_date": "2023-06-01",
+      "company_code": "G01",
+      "currency": "人民币",
+      "exchange_rate": 1.0,
+      "payment_terms": "30%预付，余款收货时付清",
+      "receipt_gross_amount": 1000.00,
+      "add_cost_amount": 0.00,
+      "invoice_deduct_amount": 10.00,
+      "account_deduct_amount": 0.00,
+      "prepay_offset_amount": 0.00,
+      "settlement_amount": 990.00,
+      "should_invoice_amount": 990.00,
+      "payable_amount": 990.00,
+      "unpaid_amount": 990.00,
+      "items": [
+        { "item_category": "RECEIPT_RETURN", "ref_doc_no": "VN202305300001", "ref_line_no": 1, "po_no": "PO202305290002", "move_type": "收货", "qty": 50, "amount_gross": 500.00 },
+        { "item_category": "RECEIPT_RETURN", "ref_doc_no": "VN202305300001", "ref_line_no": 2, "po_no": "PO202305290002", "move_type": "收货", "qty": 50, "amount_gross": 500.00 },
+        { "item_category": "DEDUCT_COST", "ref_doc_no": "DC202305310017", "amount_gross": 10.00 },
+        { "item_category": "INVOICE", "ref_doc_no": "INV20230531001", "invoice_code": "31053101", "invoice_no": "11111111", "invoice_date": "2023-05-31", "amount_gross": 990.00 }
+      ]
+    },
+    {
+      "id": "1668000000000040002",
+      "els_account": "31015758",
+      "reconciliation_no": "SR202305200001",
+      "creator_els": "31047507",
+      "supplier_els": "31047507",
+      "supplier_name": "北京非标公司",
+      "status": "INVOICE_CONFIRMED",
+      "start_date": "2023-05-01",
+      "end_date": "2023-05-31",
+      "company_code": "G01",
+      "currency": "人民币",
+      "receipt_gross_amount": 1290.00,
+      "add_cost_amount": 0.00,
+      "invoice_deduct_amount": 0.00,
+      "account_deduct_amount": 0.00,
+      "prepay_offset_amount": 0.00,
+      "settlement_amount": 1290.00,
+      "should_invoice_amount": 1290.00,
+      "payable_amount": 1290.00,
+      "unpaid_amount": 1290.00,
+      "items": []
+    }
+  ],
+  "add_costs": [
+    { "id": "1668000000000041001", "els_account": "31015758", "cost_no": "AC202305260018", "template_code": "TC2021050601", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "reconcile_flag": "未对账", "status": "CONFIRMED", "purchase_org_code": "C01", "company_code": "G01", "amount_gross": 200.00 }
+  ],
+  "deduct_costs": [
+    { "id": "1668000000000042001", "els_account": "31015758", "deduct_no": "DC202305310017", "template_code": "TC2021041405", "supplier_els": "31053101", "supplier_name": "test-代注册供应商名称", "deduct_mode": "票扣", "reconcile_flag": "已对账", "status": "CONFIRMED", "purchase_org_code": "C01", "company_code": "G01", "amount_gross": 10.00, "deduct_reason": "外包装破损扣款" }
+  ],
+  "payment_applies": [
+    {
+      "id": "1668000000000043001",
+      "els_account": "31015758",
+      "payment_apply_no": "PA202306050027",
+      "payment_type": "月结款",
+      "apply_date": "2023-05-31",
+      "status": "UNPAID",
+      "approval_status": "未审批",
+      "supplier_els": "31053101",
+      "supplier_name": "test-代注册供应商名称",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "currency": "人民币",
+      "apply_amount_gross": 990.00,
+      "paid_amount_gross": 0.00,
+      "payment_method": "银行",
+      "payment_terms": "30%预付，余款收货时付清",
+      "buyer_owner": "yangmanjiang_杨满江",
+      "source_reconcile_no": "PR202305310001"
+    },
+    {
+      "id": "1668000000000043002",
+      "els_account": "31015758",
+      "payment_apply_no": "PA202305260004",
+      "payment_type": "预付款",
+      "apply_date": "2023-05-26",
+      "status": "PAID",
+      "approval_status": "审批通过",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "currency": "人民币",
+      "apply_amount_gross": 5280.00,
+      "paid_amount_gross": 5280.00,
+      "payment_method": "银行",
+      "payment_terms": "30 DAYS AMS",
+      "source_po_no": "PO202306070002"
+    }
+  ],
+  "invoice_profiles": [
+    { "id": "1668000000000044001", "els_account": "31015758", "party_role": "BUYER", "target_els": "31015758", "company_code": "G01", "company_name": "深圳企企通科技有限公司", "taxpayer_id": "9144030031931466XX" },
+    { "id": "1668000000000044002", "els_account": "31015758", "party_role": "SELLER", "target_els": "31015852", "company_code": null, "company_name": "福建季节留恋有限公司", "taxpayer_id": "91350100MA2XXXXX1X" }
+  ],
+  "quality_checks": [
+    { "id": "1668000000000045001", "els_account": "31015758", "check_no": "CK202306070001", "status": "COMPLETED", "source_type": "手动创建", "voucher_no": null, "template_code": "TC2023031303", "company_code": "G01", "factory_code": "D01", "check_qty": 100, "qualified_qty": 100, "unqualified_qty": 0, "check_result": "合格", "can_input_result": false },
+    { "id": "1668000000000045002", "els_account": "31015758", "check_no": "CK202306050001", "status": "CHECKING", "source_type": "收货凭证", "voucher_no": "VN202306050001", "template_code": "TC2021092301", "company_code": "G01", "factory_code": "D01", "supplier_els": "31047507", "check_qty": 30, "qualified_qty": 0, "unqualified_qty": 0, "check_result": null, "can_input_result": true }
+  ],
+  "supplier_rectifications": [
+    {
+      "id": "1668000000000046001",
+      "els_account": "31015758",
+      "rectification_no": "ZG202305250001",
+      "rectification_type": "现场考察整改",
+      "status": "RECTIFYING",
+      "supplier_els": "31015808",
+      "supplier_name": "深圳市演示供应商",
+      "company_code": "LS",
+      "purchase_org_code": "ls2",
+      "pre_publish_approval": false,
+      "result_approval": false,
+      "can_review": false
+    },
+    {
+      "id": "1668000000000046002",
+      "els_account": "31015758",
+      "rectification_no": "ZG202305160001",
+      "rectification_type": "绩效整改",
+      "status": "REVIEWING",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "supplier_erp_code": "20230410",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "pre_publish_approval": true,
+      "result_approval": true,
+      "can_review": true,
+      "review_team": [
+        { "member_account": "lifeng", "member_name": "李峰", "is_leader": true }
+      ]
+    }
+  ],
+  "perf_norms": [
+    { "norm_code": "PN202303150001", "norm_name": "服务态度", "norm_type": "服务", "is_additional": true, "scoring_mode": "系统计算", "status": "VALID" },
+    { "norm_code": "PN202303130001", "norm_name": "成本", "norm_type": "成本", "is_additional": false, "scoring_mode": "系统计算", "status": "VALID" },
+    { "norm_code": "PN202303130002", "norm_name": "交付", "norm_type": "交付", "is_additional": false, "scoring_mode": "手工填写", "status": "VALID" },
+    { "norm_code": "PN202303130003", "norm_name": "质量", "norm_type": "质量", "is_additional": false, "scoring_mode": "手工填写", "status": "VALID" },
+    { "norm_code": "PN202303130004", "norm_name": "技术", "norm_type": "技术", "is_additional": false, "scoring_mode": "手工填写", "status": "VALID" },
+    { "norm_code": "PN202303130005", "norm_name": "服务", "norm_type": "服务", "is_additional": false, "scoring_mode": "手工填写", "status": "VALID" }
+  ],
+  "perf_templates": [
+    {
+      "perf_template_no": "T2023031301",
+      "perf_template_name": "通用绩效考核",
+      "perf_template_ver": 1,
+      "status": "USED",
+      "effective_date": "2023-03-13",
+      "weights": { "成本": 30, "交付": 30, "质量": 20, "技术": 10, "服务": 10 }
+    },
+    {
+      "perf_template_no": "T2023060601",
+      "perf_template_name": "办公用品类供应商考核模板",
+      "perf_template_ver": 1,
+      "status": "USED",
+      "effective_date": "2023-06-06",
+      "weights": { "成本": 30, "交付": 30, "质量": 20, "技术": 10, "服务": 10 }
+    }
+  ],
+  "perf_tolerances": {
+    "qty_tolerances": [
+      { "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "supplier_erp_code": "20230410", "account_group": "普通供应商", "qty_tolerance": 10 },
+      { "supplier_els": "31019044", "supplier_name": "不协同XX有限公司", "account_group": "普通供应商", "qty_tolerance": 5 }
+    ],
+    "time_tolerances": [
+      { "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "supplier_erp_code": "20230410", "account_group": "普通供应商", "early_tolerance": 5, "delay_tolerance": 2, "time_unit": "天", "version_no": 1, "is_current": true }
+    ],
+    "time_windows": [
+      { "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "account_group": "普通供应商", "window_type": "绩效申诉", "window_days": 4 }
+    ]
+  },
+  "perf_otd_details": [
+    {
+      "id": "1668000000000048001",
+      "els_account": "31015758",
+      "notice_no": "TZ202304180001",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "voucher_no": "VN202304180001",
+      "sap_move_code": "101",
+      "debit_credit_flag": "+",
+      "arrival_confirm_time": "2023-04-18 14:30:00",
+      "time_judgement": "延迟",
+      "required_qty": 400,
+      "received_qty": 398,
+      "qty_judgement": "不合格",
+      "perf_judgement": "不合格",
+      "appeal_status": "APPEALING",
+      "appeal_user": "1001_陈晓",
+      "appeal_reason": "因周末延期",
+      "appeal_date": "2023-04-18"
+    }
+  ],
+  "perf_assessments": [
+    {
+      "id": "1668000000000049001",
+      "els_account": "31015758",
+      "report_no": "PT2023061209",
+      "report_name": "20236月绩效考评",
+      "status": "SCORED",
+      "assess_cycle": "月度",
+      "org_type": "公司",
+      "org_code": "G01",
+      "perf_template_no": "T2023031301"
+    }
+  ],
+  "perf_reports": [
+    {
+      "id": "1668000000000050001",
+      "els_account": "31015758",
+      "bg_report_no": "BG202306120001",
+      "assessment_no": "PT2023061209",
+      "report_name": "20236月绩效考评",
+      "assess_cycle": "月度",
+      "publish_status": "UNPUBLISHED",
+      "supplier_els": "31016453",
+      "supplier_name": "福建艾达传媒有限公司",
+      "supplier_stage": "QUALIFIED",
+      "exact_score": 17.3,
+      "display_score": 17,
+      "grade": "D"
+    },
+    {
+      "id": "1668000000000050002",
+      "els_account": "31015758",
+      "bg_report_no": "BG202306120002",
+      "assessment_no": "PT2023061209",
+      "report_name": "20236月绩效考评",
+      "assess_cycle": "月度",
+      "publish_status": "UNPUBLISHED",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "supplier_category": "客户电子",
+      "supplier_stage": "QUALIFIED",
+      "exact_score": 16.7,
+      "display_score": 17,
+      "grade": "D"
+    }
+  ]
+}

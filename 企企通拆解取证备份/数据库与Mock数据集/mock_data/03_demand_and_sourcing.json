@@ -1,0 +1,207 @@
+{
+  "purchase_requests": [
+    {
+      "id": "1668000000000020001",
+      "els_account": "31015758",
+      "pr_no": "PR202306050002",
+      "pr_type": "原辅材料",
+      "title": "6月核心原辅料采购申请",
+      "status": "TRANSFERRED",
+      "source_type": "SRM",
+      "is_material_required": true,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "apply_date": "2023-06-05",
+      "apply_dept_code": "801",
+      "applicant": "yangmanjiang_杨满江",
+      "approval_status": "审批通过",
+      "items": [
+        { "id": "1668000000000020101", "line_no": 1, "line_status": "已转需求", "factory_code": "D01", "purchase_type": "标准", "material_code": "WL20230310023", "material_name": "黑米奶酪", "quantity": 100, "unit": "箱", "required_date": "2023-06-20" },
+        { "id": "1668000000000020102", "line_no": 2, "line_status": "已转需求", "factory_code": "D01", "purchase_type": "标准", "material_code": "WL0530", "material_name": "白毫银针", "quantity": 50, "unit": "盒", "required_date": "2023-06-20" },
+        { "id": "1668000000000020103", "line_no": 3, "line_status": "已转需求", "factory_code": "D01", "purchase_type": "标准", "material_code": "WL0529", "material_name": "福鼎白茶", "quantity": 80, "unit": "盒", "required_date": "2023-06-25" }
+      ]
+    },
+    {
+      "id": "1668000000000020002",
+      "els_account": "31015758",
+      "pr_no": "PR202305290001",
+      "pr_type": "原辅材料",
+      "title": "邀请注册供应商测试采购申请",
+      "status": "TRANSFERRED",
+      "source_type": "SRM",
+      "is_material_required": true,
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "apply_date": "2023-05-29",
+      "apply_dept_code": "801",
+      "applicant": "yangmanjiang_杨满江",
+      "approval_status": "审批通过",
+      "items": [
+        { "id": "1668000000000020201", "line_no": 1, "line_status": "已转需求", "factory_code": "D01", "purchase_type": "标准", "material_code": "10001", "material_name": "test-物料名称", "quantity": 50, "unit": "个", "required_date": "2023-06-05" }
+      ]
+    }
+  ],
+  "demand_pool": [
+    { "id": "1668000000000021001", "els_account": "31015758", "pr_no": "PR202306050002", "pr_line_no": 1, "pool_status": "ENQUIRY_CREATED", "material_code": "WL20230310023", "material_name": "黑米奶酪", "demand_qty": 100, "transferred_po_qty": 0, "target_doc_type": "PE", "target_doc_no": "PE202306080001", "buyer_account": "chenyaping_陈雅萍" },
+    { "id": "1668000000000021002", "els_account": "31015758", "pr_no": "PR202306050002", "pr_line_no": 2, "pool_status": "BID_CREATED", "material_code": "WL0530", "material_name": "白毫银针", "demand_qty": 50, "transferred_po_qty": 0, "target_doc_type": "EB", "target_doc_no": "EB202306080001", "buyer_account": "chenyaping_陈雅萍" },
+    { "id": "1668000000000021003", "els_account": "31015758", "pr_no": "PR202306050002", "pr_line_no": 3, "pool_status": "PENDING_SOURCING", "material_code": "WL0529", "material_name": "福鼎白茶", "demand_qty": 80, "transferred_po_qty": 0, "target_doc_type": null, "target_doc_no": null, "buyer_account": "lifeng_李峰" },
+    { "id": "1668000000000021004", "els_account": "31015758", "pr_no": "PR202305290001", "pr_line_no": 1, "pool_status": "FULL_PO", "material_code": "10001", "material_name": "test-物料名称", "demand_qty": 50, "transferred_po_qty": 50, "target_doc_type": "PO", "target_doc_no": "PO202305290001", "buyer_account": "yangmanjiang_杨满江" }
+  ],
+  "enquiries": [
+    {
+      "id": "1668000000000022001",
+      "els_account": "31015758",
+      "enquiry_no": "PE202306080001",
+      "enquiry_desc": "2023年6月原辅料公开询价",
+      "status": "BARGAINING",
+      "enquiry_mode": "邀请询价",
+      "quote_deadline": "2023-06-15 18:00:00",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "currency": "人民币",
+      "collusion_checked": true,
+      "items": [
+        { "line_no": 1, "material_code": "WL20230310023", "material_desc": "黑米奶酪", "quantity": 100, "unit": "箱" }
+      ],
+      "supplier_quotes": [
+        { "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "is_substitute": false, "quote_status": "QUOTED", "quote_price_gross": 185.00, "quote_ip": "116.24.65.10" },
+        { "supplier_els": "31019044", "supplier_name": "不协同XX有限公司", "is_substitute": true, "quote_status": "QUOTED", "quote_price_gross": 192.00, "quote_ip": "175.0.117.218" }
+      ]
+    }
+  ],
+  "ebiddings": [
+    {
+      "id": "1665538875647455233",
+      "els_account": "31015758",
+      "bidding_no": "EB202305120003",
+      "round_no": 1,
+      "bidding_title": "反向多轮次竞价测试",
+      "status": "NEW_ROUND",
+      "bidding_type": "反向竞价",
+      "quote_mode": "英式",
+      "rank_mode": "总价",
+      "start_mode": "手动",
+      "decrement_unit": "金额",
+      "extend_rule": "不自动延期",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "owner_name": "guchengjun"
+    },
+    {
+      "id": "1665538875647455234",
+      "els_account": "31015758",
+      "bidding_no": "EB202305120003",
+      "round_no": 2,
+      "bidding_title": "反向多轮次竞价测试-第2轮",
+      "status": "PENDING_BID",
+      "bidding_type": "反向竞价",
+      "quote_mode": "英式",
+      "rank_mode": "总价",
+      "start_mode": "手动",
+      "decrement_unit": "金额",
+      "extend_rule": "不自动延期",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "owner_name": "guchengjun"
+    }
+  ],
+  "eval_regulations": [
+    {
+      "id": "1668000000000024001",
+      "els_account": "31015758",
+      "regulation_no": "BR202303130001",
+      "regulation_name": "企业资质与交付保障能力",
+      "regulation_type": "技术条例",
+      "question_type": "多选题",
+      "max_score": 75.00,
+      "is_referenced": true,
+      "options": [
+        { "code": "A", "label": "具备ISO9001及行业核心资质", "score": 35 },
+        { "code": "B", "label": "近3年有同类头部客户案例", "score": 25 },
+        { "code": "C", "label": "自有生产基地与备货能力", "score": 15 }
+      ]
+    }
+  ],
+  "eval_templates": [
+    {
+      "id": "1668000000000025001",
+      "els_account": "31015758",
+      "template_no": "BET202303130001",
+      "template_name": "通用招标评标模板",
+      "status": "EFFECTIVE",
+      "business_weight": 40.00,
+      "tech_weight": 60.00,
+      "regulation_nos": ["BR202303130001"]
+    }
+  ],
+  "specialists": [
+    { "id": "1668000000000026001", "els_account": "31015758", "specialist_account": "lifeng", "specialist_name": "李峰", "specialist_type": "综合专家", "dept_name": "采购中心", "status": "ENABLED" },
+    { "id": "1668000000000026002", "els_account": "31015758", "specialist_account": "chenyaping", "specialist_name": "陈雅萍", "specialist_type": "商务专家", "dept_name": "采购中心", "status": "ENABLED" }
+  ],
+  "tenders": [
+    {
+      "id": "1650765108839555074",
+      "els_account": "31015758",
+      "tender_no": "ZB202304250001",
+      "short_title": "单标分标",
+      "project_name": "Test单标包20230425",
+      "status": "EVALUATING",
+      "doc_template_code": "TC2021050706",
+      "eval_template_no": "BET202303130001",
+      "tender_mode": "公开招标",
+      "eval_method": "线下评标",
+      "award_method": "综合评标",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "buyer_name": "chenyaping_陈雅萍",
+      "publish_time": "2023-04-25 15:42:31",
+      "publisher": "chenyaping"
+    },
+    {
+      "id": "1661265108839555088",
+      "els_account": "31015758",
+      "tender_no": "ZB202305240001",
+      "short_title": null,
+      "project_name": "物流项目招标",
+      "status": "AWARDED",
+      "doc_template_code": "TC2021050706",
+      "eval_template_no": "BET202303130001",
+      "tender_mode": "公开招标",
+      "eval_method": "线上评标",
+      "company_code": "G01",
+      "purchase_org_code": "C01",
+      "buyer_name": "lifeng_李峰",
+      "publish_time": "2023-05-24 16:22:43",
+      "publisher": "lifeng"
+    }
+  ],
+  "clarifications": [
+    { "id": "1668000000000028001", "els_account": "31015758", "clarification_no": "CN202306050001", "business_type": "竞价", "business_no": "EB202305120003", "business_id": "1665538875647455233", "matter_title": "111111111", "matter_content_html": "<p>竞价规则补充说明</p>", "publish_status": "UNPUBLISHED", "created_by": "huangxin_黄鑫" },
+    { "id": "1668000000000028002", "els_account": "31015758", "clarification_no": "CN202304250006", "business_type": "招标", "business_no": "ZB202304250001", "business_id": "1650765108839555074", "business_desc": "单标分标", "matter_title": "澄清招标文件", "matter_content_html": "<p>需要缴纳投标保证金并上传回执</p>", "publish_status": "PUBLISHED", "created_by": "chenyaping_陈雅萍" }
+  ],
+  "mentorings": [
+    {
+      "id": "1668000000000029001",
+      "els_account": "31015758",
+      "mentoring_no": "MN202304250004",
+      "business_type": "招标",
+      "business_no": "ZB202304250001",
+      "business_id": "1650765108839555074",
+      "business_desc": "单标分标",
+      "supplier_els": "31016453",
+      "supplier_name": "福建艾达传媒有限公司",
+      "title": "供应商发起的答疑",
+      "question_content": "供应商发起的答疑",
+      "reply_target": "提问者",
+      "read_status": "READ",
+      "contact_account": "1001",
+      "contact_name": "31016453_陈雅萍2",
+      "contact_phone": "18396529169",
+      "contact_email": "946461219@qq.com",
+      "receive_time": "2023-04-25 17:38:48",
+      "replies": [
+        { "answer_content": "请按招标文件第3章要求提供近三年财务审计报告。", "reply_status": "UNPUBLISHED" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "dashboard_todo_cards": [
+    { "title": "到货管理(发货在途)", "count": 4, "color": "#3886F5", "route": "/srm/delivery/purchase/PurchaseArrivalHeadList" },
+    { "title": "收货管理(发货在途)", "count": 4, "color": "#F6885A", "route": "/srm/delivery/purchase/PurchaseDeliveryHeadList" },
+    { "title": "收货管理(已到货)", "count": 2, "color": "#3BDBCC", "route": "/srm/delivery/purchase/PurchaseDeliveryHeadList" },
+    { "title": "收货管理(部分收货)", "count": 2, "color": "#FACD64", "route": "/srm/delivery/purchase/PurchaseDeliveryHeadList" },
+    { "title": "来料检测(检测中)", "count": 1, "color": "#3886F5", "route": "/srm/delivery/purchase/PurchaseQualityCheckList" }
+  ],
+  "platform_notices": [
+    {
+      "id": "1666798134575726593",
+      "els_account": "30733954",
+      "notice_tag": "常",
+      "notice_title": "企企通获评“2022年度数字化优秀供应商”，携手天能股份共筑新能源产业数智化未来",
+      "business_type": null,
+      "business_id": null,
+      "publish_time": "2023-06-08 21:23:37",
+      "created_by": "李睿"
+    },
+    {
+      "id": "1650785003291648002",
+      "els_account": "31015758",
+      "notice_tag": "常",
+      "notice_title": "Q3演示Test单标包20230425招标公告",
+      "business_type": "bidding",
+      "business_id": "1650765108839555074",
+      "publish_time": "2023-04-25 16:00:00",
+      "created_by": "chenyaping_陈雅萍"
+    },
+    {
+      "id": "1562021452853870593",
+      "els_account": "30733955",
+      "notice_tag": "常",
+      "notice_title": "许龙英团队公开询价",
+      "business_type": "enquiry",
+      "business_id": "1561960166350716930",
+      "template_version": 1,
+      "publish_time": "2022-08-23 10:00:00",
+      "created_by": "许龙英"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1668000000000060001",
+      "els_account": "31015758",
+      "business_type": "供应商准入",
+      "source_doc_no": "AMSM202306120001",
+      "file_type": "其他",
+      "file_name": "SRM-Q3-功能清单(2)(1).pdf",
+      "file_path": "/files/31015758/20230612/SRM-Q3-功能清单(2)(1).pdf",
+      "file_size_bytes": 233455,
+      "uploader_els": "31015758",
+      "uploader_sub": "chenyaping",
+      "is_sent": false,
+      "is_received": false,
+      "created_date": "2023-06-12 21:46:47"
+    },
+    {
+      "id": "1668000000000060002",
+      "els_account": "31015758",
+      "business_type": "简式合同管理",
+      "source_doc_no": "CN202306050006",
+      "file_type": "其他",
+      "file_name": "Snipaste_20230605.png",
+      "file_path": "/files/31015758/20230605/Snipaste_20230605.png",
+      "file_size_bytes": 259938,
+      "uploader_els": "31015758",
+      "uploader_sub": "huangxin",
+      "is_sent": false,
+      "is_received": false,
+      "created_date": "2023-06-05 10:27:26"
+    }
+  ],
+  "material_documents": [
+    {
+      "id": "1668000000000061001",
+      "els_account": "31015758",
+      "material_code": "WL0530",
+      "material_name": "白毫银针",
+      "doc_version": "v1.0",
+      "source_type": "系统上传",
+      "effective_date": "2023-06-07",
+      "expiry_date": "2024-06-30",
+      "file_name": "【导入】按物料规格书.xlsx",
+      "file_size_bytes": 21504,
+      "uploader_sub": "chenyaping",
+      "upload_time": "2023-06-07 22:27:02"
+    },
+    {
+      "id": "1668000000000061002",
+      "els_account": "31015758",
+      "material_code": "D1210",
+      "material_name": "美的空调",
+      "doc_version": "3",
+      "source_type": "系统上传",
+      "effective_date": "2023-05-22",
+      "expiry_date": "2024-05-22",
+      "file_name": "供应商物料技术规范.pdf",
+      "file_size_bytes": 14157,
+      "uploader_sub": "lifeng",
+      "upload_time": "2023-05-22 11:46:34"
+    }
+  ],
+  "surveys": [
+    {
+      "id": "1668000000000062001",
+      "els_account": "31015758",
+      "survey_no": "SV202303270007",
+      "survey_name": "0327w问卷调查",
+      "survey_desc": "0327w问卷调查",
+      "survey_type": "调查",
+      "survey_scope": "内部",
+      "survey_version": 1,
+      "start_date": "2023-03-27",
+      "end_date": "2023-04-30",
+      "status": "PUBLISHED",
+      "company_code": "G01",
+      "owner_name": "chenyaping_陈雅萍",
+      "respondents": [
+        { "respondent_els": "31015758", "respondent_sub": "chenyaping", "respondent_name": "陈雅萍", "is_assigned": true, "submit_status": "SUBMITTED", "submit_ip": "175.0.117.218", "submit_date": "2023-03-27" }
+      ]
+    }
+  ],
+  "work_orders": [
+    {
+      "id": "1668000000000063001",
+      "els_account": "31015758",
+      "work_order_no": "WO20230517000024",
+      "work_order_type": "咨询",
+      "module_name": "订单协同",
+      "title": "订单导出字段配置咨询",
+      "content": "12",
+      "submitter_els": "31015758",
+      "submitter_name": "huangxin",
+      "handler_name": "lsw",
+      "status": "CONFIRMING",
+      "logs": [
+        { "sender_account": "huangxin", "sender_name": "huangxin_企企通采购中心", "message_text": "请确认订单行自定义列导出规则", "sent_time": "2023-06-05 10:04:12" }
+      ]
+    }
+  ]
+}

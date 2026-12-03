@@ -1,0 +1,173 @@
+{
+  "tenant_company": {
+    "id": "1668000000000000001",
+    "els_account": "31015758",
+    "code": "Q3DEMO",
+    "name": "浙江日高智能机械股份有限公司",
+    "short_name": "Q3演示",
+    "tenant_role": "PURCHASER",
+    "homepage_configured": false
+  },
+  "user_accounts": [
+    {
+      "id": "1668000000000000101",
+      "els_account": "31015758",
+      "sub_account": "guchengjun",
+      "user_name": "浙江日高智能机械股份有限公司",
+      "ui_theme": {
+        "menu_style": "light",
+        "primary_color": "#1890FF",
+        "nav_mode": "sidemenu",
+        "content_width": "fixed",
+        "color_weak": false,
+        "multi_tab": true,
+        "expand_first_menu": true
+      }
+    },
+    {
+      "id": "1668000000000000102",
+      "els_account": "31015758",
+      "sub_account": "chenyaping",
+      "user_name": "chenyaping_陈雅萍"
+    },
+    {
+      "id": "1668000000000000103",
+      "els_account": "31015758",
+      "sub_account": "lifeng",
+      "user_name": "lifeng_李峰"
+    },
+    {
+      "id": "1668000000000000104",
+      "els_account": "31015758",
+      "sub_account": "yangmanjiang",
+      "user_name": "yangmanjiang_杨满江",
+      "email": "yangmanjiang@51qqt.com"
+    },
+    {
+      "id": "1668000000000000105",
+      "els_account": "31015758",
+      "sub_account": "huangxin",
+      "user_name": "huangxin_黄鑫"
+    }
+  ],
+  "org_units": [
+    { "id": "1668000000000001001", "els_account": "31015758", "org_code": "G01", "org_name": "G01_深圳企企通科技有限公司", "org_type": "COMPANY", "parent_org_code": null, "currency": "人民币", "status": "ENABLED" },
+    { "id": "1668000000000001002", "els_account": "31015758", "org_code": "huayu", "org_name": "huayu_安徽华宇科技有限公司", "org_type": "COMPANY", "parent_org_code": null, "currency": "人民币", "status": "ENABLED" },
+    { "id": "1668000000000001003", "els_account": "31015758", "org_code": "LS", "org_name": "LS_LS公司", "org_type": "COMPANY", "parent_org_code": null, "currency": "人民币", "status": "ENABLED" },
+    { "id": "1668000000000001004", "els_account": "31015758", "org_code": "C01", "org_name": "C01_深圳企企通采购中心", "org_type": "PURCHASE_ORG", "parent_org_code": "G01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001005", "els_account": "31015758", "org_code": "ls2", "org_name": "ls2_LS采购组织", "org_type": "PURCHASE_ORG", "parent_org_code": "LS", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001006", "els_account": "31015758", "org_code": "D01", "org_name": "D01_深圳企企通工厂", "org_type": "FACTORY", "parent_org_code": "G01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001007", "els_account": "31015758", "org_code": "D02", "org_name": "D02_广州企企通工厂", "org_type": "FACTORY", "parent_org_code": "G01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001008", "els_account": "31015758", "org_code": "K01", "org_name": "K01_深圳企企通仓库", "org_type": "STORAGE_LOCATION", "parent_org_code": "D01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001009", "els_account": "31015758", "org_code": "CK_CYP", "org_name": "CK_CYP 仓库1", "org_type": "STORAGE_LOCATION", "parent_org_code": "D01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001010", "els_account": "31015758", "org_code": "Z01", "org_name": "Z01_企企通采购组", "org_type": "PURCHASE_GROUP", "parent_org_code": "C01", "currency": null, "status": "ENABLED" },
+    { "id": "1668000000000001011", "els_account": "31015758", "org_code": "801", "org_name": "801_研发与生产部", "org_type": "DEPARTMENT", "parent_org_code": "G01", "currency": null, "status": "ENABLED" }
+  ],
+  "material_categories": [
+    { "id": "1668000000000002001", "els_account": "31015758", "category_code": "Test120302", "category_name": "本体钣金", "level_code": null, "parent_code": null, "quota_strategy_flag": false, "status": "NORMAL", "created_by": "chenyaping_陈雅萍", "created_date": "2023-06-12 16:57:11" },
+    { "id": "1668000000000002002", "els_account": "31015758", "category_code": "X", "category_name": "消杀品", "level_code": "001", "parent_code": null, "quota_strategy_flag": false, "status": "NORMAL", "created_by": "chenyaping_陈雅萍", "created_date": "2023-05-10 10:00:00" },
+    { "id": "1668000000000002003", "els_account": "31015758", "category_code": "0703", "category_name": "果酱类", "level_code": "1", "parent_code": null, "quota_strategy_flag": false, "status": "NORMAL", "created_by": "chenyaping_陈雅萍", "created_date": "2023-05-15 14:40:00" },
+    { "id": "1668000000000002004", "els_account": "31015758", "category_code": "0708", "category_name": "蜜糖类", "level_code": "1", "parent_code": null, "quota_strategy_flag": false, "status": "NORMAL", "created_by": "chenyaping_陈雅萍", "created_date": "2023-05-15 14:45:46" },
+    { "id": "1668000000000002005", "els_account": "31015758", "category_code": "CY10450012001", "category_name": "按键开关", "level_code": "3", "parent_code": "CY104", "quota_strategy_flag": true, "status": "NORMAL", "created_by": "huikeju", "created_date": "2023-03-21 09:08:08" },
+    { "id": "1668000000000002006", "els_account": "31015758", "category_code": "test-物料分类", "category_name": "test-物料分类名称", "level_code": "1", "parent_code": null, "quota_strategy_flag": false, "status": "VOID", "created_by": "yangmanjiang_杨满江", "created_date": "2023-05-29 10:34:17" },
+    { "id": "1668000000000002007", "els_account": "31015758", "category_code": "非标件", "category_name": "非标件", "level_code": "1", "parent_code": null, "quota_strategy_flag": false, "status": "NORMAL", "created_by": "chenyaping_陈雅萍", "created_date": "2023-05-01 09:00:00" }
+  ],
+  "materials": [
+    { "id": "1668000000000003001", "els_account": "31015758", "material_code": "GB0001", "material_name": "钢板", "material_desc": "钢板", "material_group": null, "category_code": "CY10450007", "base_unit": "张", "group_deleted_flag": true },
+    { "id": "1668000000000003002", "els_account": "31015758", "material_code": "WL0530", "material_name": "白毫银针", "material_desc": "特级白毫银针", "material_group": "通用型", "category_code": "0703", "base_unit": "盒", "group_deleted_flag": false },
+    { "id": "1668000000000003003", "els_account": "31015758", "material_code": "WL0529", "material_name": "福鼎白茶", "material_desc": "福鼎白茶", "material_group": "通用型", "category_code": "X", "base_unit": "盒", "group_deleted_flag": false },
+    { "id": "1668000000000003004", "els_account": "31015758", "material_code": "FB2023", "material_name": "非标电子", "material_desc": "定制非标电子模块", "material_group": "非标", "category_code": "非标件", "base_unit": "套", "group_deleted_flag": false },
+    { "id": "1668000000000003005", "els_account": "31015758", "material_code": "WL20230418", "material_name": "耳机（交货计划）", "material_desc": "智能蓝牙耳机", "material_group": "通用型", "category_code": "CY10450012001", "base_unit": "副", "group_deleted_flag": false },
+    { "id": "1668000000000003006", "els_account": "31015758", "material_code": "D1210", "material_name": "美的空调", "material_desc": "1.5P变频挂机", "material_group": "通用型", "category_code": "CY10450012001", "base_unit": "台", "group_deleted_flag": false },
+    { "id": "1668000000000003007", "els_account": "31015758", "material_code": "1210001", "material_name": "晶体管1号787", "material_desc": "半导体晶体管", "material_group": "通用型", "category_code": "CY10450012001", "base_unit": "个", "group_deleted_flag": false },
+    { "id": "1668000000000003008", "els_account": "31015758", "material_code": "10001", "material_name": "test-物料名称", "material_desc": "test-物料描述", "material_group": "通用型", "category_code": "test-物料分类", "base_unit": "个", "group_deleted_flag": false },
+    { "id": "1668000000000003009", "els_account": "31015758", "material_code": "WL20230310023", "material_name": "黑米奶酪", "material_desc": "黑米奶酪原料", "material_group": "通用型", "category_code": "0703", "base_unit": "箱", "group_deleted_flag": false }
+  ],
+  "price_records": [
+    {
+      "id": "1668000000000004001",
+      "els_account": "31015758",
+      "price_record_no": "PC202306050111",
+      "record_type": "标准",
+      "status": "NEW",
+      "approval_status": "UNAPPROVED",
+      "supplier_els": "1150200",
+      "supplier_name": "阿里巴巴丝路有限公司",
+      "purchase_org_code": "C01",
+      "material_code": "D1210",
+      "currency": "人民币",
+      "price_net": 2123.8938,
+      "price_gross": 2400.0000,
+      "effective_date": "2023-06-15",
+      "expiry_date": "2024-06-15",
+      "created_by": "huangxin_黄鑫",
+      "last_modified_by": "huangxin_黄鑫",
+      "last_modified_date": "2023-06-05 13:57:22"
+    },
+    {
+      "id": "1668000000000004002",
+      "els_account": "31015758",
+      "price_record_no": "PC202305290110",
+      "record_type": "标准",
+      "status": "EFFECTIVE",
+      "approval_status": "APPROVED",
+      "supplier_els": "31053101",
+      "supplier_name": "test-代注册供应商名称",
+      "purchase_org_code": "C01",
+      "material_code": "10001",
+      "currency": "人民币",
+      "price_net": 8.8496,
+      "price_gross": 10.0000,
+      "effective_date": "2023-05-29",
+      "expiry_date": "2024-05-29",
+      "created_by": "yangmanjiang_杨满江",
+      "last_modified_by": "system",
+      "last_modified_date": "2023-06-12 00:20:00"
+    },
+    {
+      "id": "1668000000000004003",
+      "els_account": "31015758",
+      "price_record_no": "PC202305290109",
+      "record_type": "标准",
+      "status": "EFFECTIVE",
+      "approval_status": "APPROVED",
+      "supplier_els": "31053102",
+      "supplier_name": "test-邀请注册供应商名称",
+      "purchase_org_code": "C01",
+      "material_code": "10001",
+      "currency": "人民币",
+      "price_net": 17.6991,
+      "price_gross": 20.0000,
+      "effective_date": "2023-05-29",
+      "expiry_date": "2024-05-29",
+      "created_by": "yangmanjiang_杨满江",
+      "last_modified_by": "system",
+      "last_modified_date": "2023-06-12 00:20:00"
+    },
+    {
+      "id": "1668000000000004004",
+      "els_account": "31015758",
+      "price_record_no": "PC202305260108",
+      "record_type": "标准",
+      "status": "EXPIRED",
+      "approval_status": "APPROVED",
+      "supplier_els": "31015852",
+      "supplier_name": "福建季节留恋有限公司",
+      "purchase_org_code": "C01",
+      "material_code": "WL0530",
+      "currency": "人民币",
+      "price_net": 500.0000,
+      "price_gross": 565.0000,
+      "effective_date": "2023-05-01",
+      "expiry_date": "2023-05-30",
+      "created_by": "chenyaping_陈雅萍",
+      "last_modified_by": "system",
+      "last_modified_date": "2023-05-31 00:00:00"
+    }
+  ],
+  "exchange_rates": [
+    { "id": "1668000000000005001", "els_account": "31015758", "rate_year": 2023, "base_currency": "人民币", "target_currency": "港币", "exchange_rate": 1.1402, "created_by": "chenyaping_陈雅萍" },
+    { "id": "1668000000000005002", "els_account": "31015758", "rate_year": 2023, "base_currency": "人民币", "target_currency": "欧元", "exchange_rate": 0.1355, "created_by": "chenyaping_陈雅萍" },
+    { "id": "1668000000000005003", "els_account": "31015758", "rate_year": 2023, "base_currency": "人民币", "target_currency": "美元", "exchange_rate": 6.8000, "created_by": "lifeng_李峰" }
+  ]
+}

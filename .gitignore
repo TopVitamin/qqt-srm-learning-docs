@@ -1,0 +1,27 @@
+# macOS / Windows 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
+# 编辑器与本地工具目录
+.vscode/
+.idea/
+.codex/
+.claude/
+*.swp
+*~
+*.log
+
+# 原始操作手册、方案PDF与录屏视频（体积大且仅作本地回查，不随仓库上传）
+企企通原始操作手册和产品介绍/
+
+# 整理前全量备份压缩包（322MB，超过GitHub单文件100MB限制，本地保留）
+企企通拆解取证备份/整理前资料拆解.zip
+
+# 前端依赖与构建产物
+企企通前端全景复刻-强盛科技/node_modules/
+企企通前端全景复刻-强盛科技/dist/
+node_modules/
+dist/

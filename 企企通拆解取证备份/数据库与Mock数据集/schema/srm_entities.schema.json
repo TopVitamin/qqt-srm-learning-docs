@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://qqt-srm-clone.local/schemas/srm_entities.schema.json",
+  "title": "企企通SRM (Q3) 核心业务实体 JSON Schema 集合",
+  "description": "依据实录视频《20230612_企企通.mp4》还原的核心数据结构约束，可直接用于Mock数据集校验或生成TypeScript/Java DTO模型。",
+  "type": "object",
+  "$defs": {
+    "SnowflakeId": { "type": "string", "pattern": "^[0-9]{15,20}$" },
+    "ElsAccount": { "type": "string", "pattern": "^[0-9]{6,12}$" },
+    "DateStr": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "OrgUnit": {
+      "type": "object",
+      "required": ["id", "els_account", "org_code", "org_name", "org_type", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "org_code": { "type": "string" },
+        "org_name": { "type": "string" },
+        "org_type": { "enum": ["COMPANY", "FACTORY", "STORAGE_LOCATION", "PURCHASE_ORG", "PURCHASE_GROUP", "DEPARTMENT"] },
+        "parent_org_code": { "type": ["string", "null"] },
+        "currency": { "type": ["string", "null"] },
+        "status": { "enum": ["ENABLED", "DISABLED"] }
+      }
+    },
+    "SupplierMaster": {
+      "type": "object",
+      "required": ["id", "els_account", "supplier_els", "supplier_name", "supplier_stage", "collab_mode"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "supplier_els": { "$ref": "#/$defs/ElsAccount" },
+        "supplier_erp_code": { "type": ["string", "null"] },
+        "supplier_name": { "type": "string" },
+        "supplier_stage": { "enum": ["STRANGER", "POTENTIAL", "QUALIFIED", "BLACKLIST", "ELIMINATED"] },
+        "account_group": { "enum": ["普通供应商", "临时供应商", "一次性供应商", "内部供应商"] },
+        "collab_mode": { "enum": ["SRM协同", "不协同"] },
+        "source_way": { "enum": ["邀请注册", "采购代注册", "批量导入", "自主注册"] },
+        "admitted_categories": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "PurchaseRequestHead": {
+      "type": "object",
+      "required": ["id", "els_account", "pr_no", "pr_type", "status", "company_code", "apply_date", "items"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "pr_no": { "type": "string", "pattern": "^PR[0-9]{12}$" },
+        "pr_type": { "type": "string" },
+        "status": { "enum": ["NEW", "VOID", "PARTIAL_RETURN", "TRANSFERRED", "FULL_RETURN", "BUDGET_PASS", "BUDGET_FAIL", "NO_BUDGET"] },
+        "company_code": { "type": "string" },
+        "apply_date": { "$ref": "#/$defs/DateStr" },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["line_no", "material_code", "material_name", "quantity", "unit"],
+            "properties": {
+              "line_no": { "type": "integer", "minimum": 1 },
+              "factory_code": { "type": ["string", "null"] },
+              "material_code": { "type": "string" },
+              "material_name": { "type": "string" },
+              "quantity": { "type": "number", "exclusiveMinimum": 0 },
+              "unit": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "PurchaseOrderHead": {
+      "type": "object",
+      "required": ["id", "els_account", "po_no", "po_type", "supplier_els", "order_status", "company_code", "purchase_org_code", "payment_terms", "payment_method", "currency", "buyer_owner", "items"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "po_no": { "type": "string", "pattern": "^PO[0-9]{12}$" },
+        "po_version": { "type": "integer", "minimum": 1 },
+        "po_type": { "type": "string" },
+        "supplier_els": { "$ref": "#/$defs/ElsAccount" },
+        "order_status": { "enum": ["NEW", "PENDING_SUPPLIER", "PENDING_BUYER", "SUPPLIER_REJECTED", "CONFIRMED", "CHANGING", "CANCELLED"] },
+        "delivery_status": { "enum": ["UNDELIVERED", "PARTIAL_RECEIVED", "FULL_RECEIVED"] },
+        "total_amount_gross": { "type": "number", "minimum": 0 },
+        "total_amount_net": { "type": "number", "minimum": 0 },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["line_no", "material_code", "order_qty", "delivery_arrangement"],
+            "properties": {
+              "line_no": { "type": "integer", "minimum": 1 },
+              "material_code": { "type": "string" },
+              "order_qty": { "type": "number", "exclusiveMinimum": 0 },
+              "delivery_arrangement": { "enum": ["送货通知", "交货计划", "订单行"] }
+            }
+          }
+        }
+      }
+    },
+    "MaterialVoucher": {
+      "type": "object",
+      "required": ["id", "els_account", "voucher_no", "voucher_line_no", "supplier_els", "voucher_date", "voucher_status", "move_type", "qty"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "voucher_no": { "type": "string", "pattern": "^VN[0-9]{12}$" },
+        "voucher_line_no": { "type": "integer", "minimum": 1 },
+        "supplier_els": { "$ref": "#/$defs/ElsAccount" },
+        "voucher_date": { "$ref": "#/$defs/DateStr" },
+        "voucher_status": { "enum": ["NORMAL", "FROZEN", "INSPECTING"] },
+        "move_type": { "enum": ["收货", "冲销收货", "退货"] },
+        "sap_move_code": { "type": "string" },
+        "debit_credit_flag": { "enum": ["+", "-"] },
+        "qty": { "type": "number" },
+        "can_reverse": { "type": "boolean" }
+      }
+    },
+    "ReconciliationHead": {
+      "type": "object",
+      "required": ["id", "els_account", "reconciliation_no", "creator_els", "supplier_els", "status", "receipt_gross_amount", "add_cost_amount", "invoice_deduct_amount", "account_deduct_amount", "prepay_offset_amount", "settlement_amount", "should_invoice_amount", "payable_amount"],
+      "properties": {
+        "id": { "$ref": "#/$defs/SnowflakeId" },
+        "els_account": { "$ref": "#/$defs/ElsAccount" },
+        "reconciliation_no": { "type": "string", "pattern": "^(PR|SR)[0-9]{12}$" },
+        "creator_els": { "$ref": "#/$defs/ElsAccount" },
+        "supplier_els": { "$ref": "#/$defs/ElsAccount" },
+        "status": { "enum": ["NEW", "PUBLISHING", "PENDING_BUYER", "PENDING_SUPPLIER", "CONFIRMED", "INVOICE_CONFIRMED", "VOID"] },
+        "receipt_gross_amount": { "type": "number" },
+        "add_cost_amount": { "type": "number" },
+        "invoice_deduct_amount": { "type": "number" },
+        "account_deduct_amount": { "type": "number" },
+        "prepay_offset_amount": { "type": "number" },
+        "settlement_amount": { "type": "number" },
+        "should_invoice_amount": { "type": "number" },
+        "payable_amount": { "type": "number" }
+      }
+    }
+  }
+}

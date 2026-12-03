@@ -1,0 +1,181 @@
+{
+  "suppliers": [
+    {
+      "id": "1668000000000010001",
+      "els_account": "31015758",
+      "supplier_els": "31015852",
+      "supplier_erp_code": "20230410",
+      "supplier_name": "福建季节留恋有限公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": "客户电子",
+      "collab_mode": "SRM协同",
+      "source_way": "邀请注册",
+      "register_mobile": "18351930001",
+      "is_non_industrial": false,
+      "is_customer_designated": false,
+      "template_code": "TC2023052302",
+      "admitted_categories": ["X", "0703", "CY105"],
+      "contacts": [
+        { "contact_sub": "1001", "contact_name": "1001_陈晓", "mobile": "18351930001", "email": "chenxiao@jijieliulian.com", "is_default": true }
+      ]
+    },
+    {
+      "id": "1668000000000010002",
+      "els_account": "31015758",
+      "supplier_els": "31053102",
+      "supplier_erp_code": null,
+      "supplier_name": "test-邀请注册供应商名称",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": null,
+      "collab_mode": "SRM协同",
+      "source_way": "邀请注册",
+      "register_mobile": "18351930998",
+      "is_non_industrial": false,
+      "is_customer_designated": false,
+      "template_code": "TC2023052302",
+      "admitted_categories": ["test-物料分类"]
+    },
+    {
+      "id": "1668000000000010003",
+      "els_account": "31015758",
+      "supplier_els": "31053101",
+      "supplier_erp_code": null,
+      "supplier_name": "test-代注册供应商名称",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": null,
+      "collab_mode": "不协同",
+      "source_way": "采购代注册",
+      "register_mobile": "18351930998",
+      "is_non_industrial": false,
+      "is_customer_designated": false,
+      "template_code": "TC2023052302",
+      "admitted_categories": []
+    },
+    {
+      "id": "1668000000000010004",
+      "els_account": "31015758",
+      "supplier_els": "31016453",
+      "supplier_erp_code": null,
+      "supplier_name": "福建艾达传媒有限公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": null,
+      "collab_mode": "SRM协同",
+      "source_way": "邀请注册",
+      "register_mobile": "18396529169",
+      "is_non_industrial": false,
+      "is_customer_designated": false,
+      "template_code": "TC2023052302",
+      "admitted_categories": ["0703"],
+      "contacts": [
+        { "contact_sub": "1001", "contact_name": "31016453_陈雅萍2", "mobile": "18396529169", "email": "946461219@qq.com", "is_default": true }
+      ]
+    },
+    {
+      "id": "1668000000000010005",
+      "els_account": "31015758",
+      "supplier_els": "31047507",
+      "supplier_erp_code": null,
+      "supplier_name": "北京非标公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": null,
+      "collab_mode": "SRM协同",
+      "source_way": "邀请注册",
+      "is_non_industrial": false,
+      "is_customer_designated": false,
+      "admitted_categories": ["非标件"]
+    },
+    {
+      "id": "1668000000000010006",
+      "els_account": "31015758",
+      "supplier_els": "31015808",
+      "supplier_erp_code": null,
+      "supplier_name": "深圳市演示供应商",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": null,
+      "collab_mode": "SRM协同",
+      "source_way": "邀请注册",
+      "admitted_categories": ["CY10450012001"]
+    },
+    {
+      "id": "1668000000000010007",
+      "els_account": "31015758",
+      "supplier_els": "31019044",
+      "supplier_erp_code": null,
+      "supplier_name": "不协同XX有限公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "collab_mode": "不协同",
+      "source_way": "采购代注册",
+      "admitted_categories": ["0703"]
+    },
+    {
+      "id": "1668000000000010008",
+      "els_account": "31015758",
+      "supplier_els": "31024973",
+      "supplier_erp_code": null,
+      "supplier_name": "福建不协同公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "supplier_category": "客户电子",
+      "collab_mode": "不协同",
+      "source_way": "采购代注册",
+      "admitted_categories": ["0703"]
+    },
+    {
+      "id": "1668000000000010009",
+      "els_account": "31015758",
+      "supplier_els": "1150200",
+      "supplier_erp_code": null,
+      "supplier_name": "阿里巴巴丝路有限公司",
+      "supplier_stage": "QUALIFIED",
+      "account_group": "普通供应商",
+      "collab_mode": "SRM协同",
+      "source_way": "自主注册",
+      "admitted_categories": ["CY10450012001"]
+    },
+    {
+      "id": "1668000000000010010",
+      "els_account": "31015758",
+      "supplier_els": "31074041",
+      "supplier_erp_code": null,
+      "supplier_name": "拓展信息编辑",
+      "supplier_stage": "POTENTIAL",
+      "account_group": "普通供应商",
+      "enterprise_nature": "代理商",
+      "supplier_type": "B",
+      "collab_mode": "SRM协同",
+      "source_way": "采购代注册",
+      "register_mobile": "18649764961",
+      "is_customer_designated": true,
+      "admitted_categories": []
+    }
+  ],
+  "invite_registers": [
+    { "id": "1668000000000011001", "els_account": "31015758", "invite_code": "jK6526JFcP", "sent_email": "946461219@qq.com", "valid_until_date": "2024-06-06", "status": "PENDING", "claimed_els": null, "claimed_sub": null, "created_by": "chenyaping_陈雅萍", "created_date": "2023-06-06 11:10:08" },
+    { "id": "1668000000000011002", "els_account": "31015758", "invite_code": "9b9gmg64o7", "sent_email": "yangmanjiang@51qqt.com", "valid_until_date": "2023-05-30", "status": "REGISTERED", "claimed_els": "31053102", "claimed_sub": "1001", "created_by": "yangmanjiang_杨满江", "created_date": "2023-05-29 10:57:47" }
+  ],
+  "access_strategies": [
+    { "id": "1668000000000012001", "els_account": "31015758", "strategy_no": "AMS202306210037", "strategy_title": "定制件准入0612", "status": "PUBLISHED", "strategy_type": "新增供应商", "purchase_org_code": "C01", "material_categories": "X", "account_groups": "普通供应商", "required_steps": "样品检测" },
+    { "id": "1668000000000012002", "els_account": "31015758", "strategy_no": "AMS202305110035", "strategy_title": "邀请注册供应商-准入策略", "status": "PUBLISHED", "strategy_type": "新增供应商", "purchase_org_code": "C01", "material_categories": "test-物料分类", "account_groups": "普通供应商", "required_steps": "资质审查,样品检测" }
+  ],
+  "access_qua_reviews": [
+    { "id": "1668000000000013001", "els_account": "31015758", "review_no": "AMQ202305110037", "review_title": "邀请注册供应商资质审查", "status": "APPROVED", "supplier_els": "31053102", "supplier_name": "test-邀请注册供应商名称", "purchase_org_code": "C01", "access_no": "AMSM202305290001", "strategy_no": "AMS202305110035" }
+  ],
+  "access_applications": [
+    { "id": "1668000000000014001", "els_account": "31015758", "access_no": "AMSM202306120001", "access_title": "20230612演示数据", "access_status": "PUBLISHED", "access_type": "新增物料分类", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "purchase_org_code": "C01", "material_categories": "CY105", "need_approval": false, "approval_status": "无需审批" },
+    { "id": "1668000000000014002", "els_account": "31015758", "access_no": "AMSM202305290001", "access_title": "邀请注册供应商-准入", "access_status": "PUBLISHED", "access_type": "新增供应商", "supplier_els": "31053102", "supplier_name": "test-邀请注册供应商名称", "purchase_org_code": "C01", "material_categories": "test-物料分类", "need_approval": true, "approval_status": "审批通过" }
+  ],
+  "supplier_info_changes": [
+    { "id": "1668000000000015001", "els_account": "31015758", "change_no": "SCN202306050006", "supplier_els": "31074041", "supplier_name": "拓展信息编辑", "initiator_els": "31074041", "status": "CONFIRMED", "need_approval": false, "approval_status": "无需审批", "created_by": "1001_pipi", "created_date": "2023-06-05 14:34:43" },
+    { "id": "1668000000000015002", "els_account": "31015758", "change_no": "SCN202305170003", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "initiator_els": "31015758", "status": "EFFECTIVE", "need_approval": false, "approval_status": "无需审批", "created_by": "chenyaping_陈雅萍", "created_date": "2023-05-17 10:54:01" }
+  ],
+  "certifications": [
+    { "id": "1668000000000016001", "els_account": "31015758", "supplier_els": "31015852", "supplier_name": "福建季节留恋有限公司", "cert_type": "ISO9001", "cert_agency": "中国质量认证中心", "cert_standard": "ISO9001:2015", "cert_date": "2023-05-29", "effective_date": "2023-05-29", "expiry_date": "2123-05-29", "is_sent": true, "is_expired": false, "template_code": "TC2023031002" }
+  ]
+}
