@@ -1,0 +1,77 @@
+name: Deploy Demo to demo.pmvitamin.com
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+concurrency:
+  group: demo-deploy-${{ github.repository }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  DEMO_SLUG: qqt-srm
+  APP_DIR: 企企通前端全景复刻-强盛科技
+  DIST_DIR: dist
+  BUILD_CMD: npx vite build --base=./
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: 企企通前端全景复刻-强盛科技/package-lock.json
+
+      - name: Install dependencies and build static demo
+        working-directory: ${{ env.APP_DIR }}
+        run: |
+          npm ci
+          ${{ env.BUILD_CMD }}
+
+      - name: Verify index.html exists
+        working-directory: ${{ env.APP_DIR }}
+        run: |
+          test -f "${{ env.DIST_DIR }}/index.html"
+
+      - name: Atomic deploy via restricted SSH
+        env:
+          DEPLOY_HOST: ${{ secrets.DEMO_DEPLOY_HOST }}
+          DEPLOY_KEY: ${{ secrets.DEMO_DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEMO_DEPLOY_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          TMP_SSH="$(mktemp -d)"
+          trap 'rm -rf "$TMP_SSH"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$TMP_SSH/id_ed25519"
+          printf '%s\n' "$KNOWN_HOSTS" > "$TMP_SSH/known_hosts"
+          chmod 600 "$TMP_SSH/id_ed25519" "$TMP_SSH/known_hosts"
+          tar -czf - -C "${{ env.APP_DIR }}/${{ env.DIST_DIR }}" . \
+            | ssh -i "$TMP_SSH/id_ed25519" \
+                  -o UserKnownHostsFile="$TMP_SSH/known_hosts" \
+                  -o StrictHostKeyChecking=yes \
+                  -o BatchMode=yes \
+                  "pmv-demo-deploy@${DEPLOY_HOST}" \
+                  "${{ env.DEMO_SLUG }}"
+
+      - name: Smoke check deployed demo
+        run: |
+          set -euo pipefail
+          URL="https://demo.pmvitamin.com/${{ env.DEMO_SLUG }}/"
+          STATUS="$(curl -fsS -o /dev/null -w '%{http_code}' "$URL")"
+          echo "GET ${URL} -> HTTP ${STATUS}"
+          test "$STATUS" -eq 200
